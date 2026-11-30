@@ -1,0 +1,9 @@
+{
+  "name": "@energiebee/energiebee-api-dummy",
+  "version": "1.0.0",
+  "description": "My first demo package for Energiebee",
+  "main": "index.js",
+  "keywords": ["energiebee", "demo"],
+  "author": "Your Name",
+  "license": "ISC"
+}
